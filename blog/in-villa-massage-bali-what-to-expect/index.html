@@ -23,13 +23,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:url" content="https://blissfulsenja.com/blog/in-villa-massage-bali-what-to-expect/">
   <meta property="og:title" content="In-Villa Massage in Bali: What Actually Happens When You Book One">
   <meta property="og:description" content="A complete walk-through of a mobile massage session in Bali — from booking on WhatsApp to setup, treatment, payment, and aftercare. Written for first-time bookers.">
-  <meta property="og:image" content="https://blissfulsenja.com/assets/img/Balinese_Traditional_Massage.png">
+  <meta property="og:image" content="https://blissfulsenja.com/assets/img/og-balinese-traditional-massage.jpg">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Blissful Senja">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="In-Villa Massage in Bali: What Actually Happens When You Book One">
   <meta name="twitter:description" content="A complete walk-through of a mobile massage session in Bali — from booking on WhatsApp to setup, treatment, payment, and aftercare. Written for first-time bookers.">
-  <meta name="twitter:image" content="https://blissfulsenja.com/assets/img/Balinese_Traditional_Massage.png">
+  <meta name="twitter:image" content="https://blissfulsenja.com/assets/img/og-balinese-traditional-massage.jpg">
 
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -40,12 +40,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "publisher": {
     "@type": "Organization",
     "name": "Blissful Senja",
-    "logo": { "@type": "ImageObject", "url": "https://blissfulsenja.com/assets/logo/logo.png" }
+    "logo": { "@type": "ImageObject", "url": "https://blissfulsenja.com/assets/logo/logo.webp" }
   },
   "datePublished": "2026-07-25",
   "dateModified": "2026-07-25",
   "mainEntityOfPage": { "@type": "WebPage", "@id": "https://blissfulsenja.com/blog/in-villa-massage-bali-what-to-expect/" },
-  "image": "https://blissfulsenja.com/assets/img/Balinese_Traditional_Massage.png"
+  "image": "https://blissfulsenja.com/assets/img/Balinese_Traditional_Massage.webp"
 }</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -100,11 +100,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- End Meta Pixel Code -->
   <script src="/assets/js/meta-tracking.js" defer></script>
 
+<link rel="preload" as="image" href="/assets/img/leaves-hero.webp" fetchpriority="high" />
 <!-- ===== Velvety design system ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" /></noscript>
 <style>
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 150px; }
+  /* The page wrapper used overflow-x: hidden, which silently cancelled the sticky
+     header. overflow-x: clip contains the same overflow without creating a scroll
+     container, so the header stays put. Older Safari ignores it and simply keeps
+     the previous non-sticky behaviour. */
+  body { overflow-x: hidden; }
   body { margin: 0; background: #F2F6EF; -webkit-font-smoothing: antialiased; }
   * { box-sizing: border-box; }
   a { color: #213721; }
@@ -118,6 +127,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .dc-hidden { display: none !important; }
   [data-dc-ref="rail"]::-webkit-scrollbar { display: none; }
   img { max-width: 100%; }
+
+  /* The sticky header's backdrop-filter makes it the containing block for any
+     position:fixed descendant, which trapped the mobile nav drawer inside the
+     header box. Move the blur to a pseudo-element so the drawer can fill the screen. */
+  .site-header { background: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .site-header::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    background: rgba(242,246,239,0.94);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
 
   .nav-toggle, .nav-wa, .nav-close { display: none; }
   @media (max-width: 900px) {
@@ -188,6 +207,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding: 16px 24px !important; font-size: 14px !important;
     }
   }
+  @media (max-width: 900px) {
+    html { scroll-padding-top: 80px; }
+  }
   @media (max-width: 900px) and (prefers-reduced-motion: reduce) {
     .site-nav, .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
       transition: none;
@@ -204,11 +226,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1383922460505005&ev=PageView&noscript=1" /></noscript>
-<div style="width: 100%; background: #F2F6EF; color: #213721; font-family: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; overflow-x: hidden;">
+<div style="width: 100%; background: #F2F6EF; color: #213721; font-family: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; overflow-x: clip;">
 
   <header style="position: sticky; top: 0; z-index: 50; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 14px clamp(20px, 4vw, 64px); background: rgba(242,246,239,0.94); backdrop-filter: blur(8px); border-bottom: 1px solid #C8D8C0;" class="site-header">
     <a href="/" style="display: flex; align-items: center; gap: 14px; text-decoration: none; flex-shrink: 0;" class="brand-link">
-      <img class="brand-mark" src="/assets/logo/logo-mark.png" alt="" style="height: 54px; width: auto; display: block;" />
+      <img class="brand-mark" src="/assets/logo/logo-mark.webp" alt="" style="height: 54px; width: auto; display: block;" />
       <span class="brand-word" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 400; letter-spacing: 0.06em; color: #213721; white-space: nowrap;">Blissful Senja</span>
     </a>
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px;" id="siteNav" class="site-nav"><button type="button" class="nav-close" id="navClose" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg></button>
@@ -225,11 +247,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
     </nav>
   
-    <a class="nav-wa" href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20massage%20with%20Blissful%20Senja." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg></a>
+    <a class="nav-wa" href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20massage%20with%20Blissful%20Senja." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.985-1.406A9.962 9.962 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"></path></svg></a>
     <button type="button" class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true"></span></button>
   </header>
 
-  <section style="padding: clamp(56px, 7vw, 104px) clamp(24px, 5vw, 88px); background: linear-gradient(rgba(20,32,20,0.76), rgba(20,32,20,0.76)), url('/assets/img/leaves-hero.jpg') center / cover no-repeat;">
+  <section style="padding: clamp(56px, 7vw, 104px) clamp(24px, 5vw, 88px); background: linear-gradient(rgba(20,32,20,0.76), rgba(20,32,20,0.76)), url('/assets/img/leaves-hero.webp') center / cover no-repeat;">
     <div style="max-width: 720px; display: flex; flex-direction: column; gap: 22px;">
       <p style="margin: 0; font-size: 13px; letter-spacing: 0.3em; text-transform: uppercase; color: #E4ECE0; animation: bsFadeUp 0.9s 0.1s both;">New to In-Villa Massage</p>
       <h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(34px, 4vw, 54px); line-height: 1.06; color: #F2F6EF; animation: bsFadeUp 0.9s 0.25s both;">In-Villa Massage in Bali: What Actually Happens When You Book One</h1>
@@ -322,6 +344,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span style="margin-top: 4px; display: inline-flex; align-items: center; gap: 9px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #213721;">Read <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 17px; height: 17px;" loading="lazy"/></span>
       </a>
 
+      <a href="/blog/glowmads-in-bali/" class="dc-h-2" style="background: #F2F6EF; padding: 28px clamp(22px, 2.2vw, 32px) 32px; display: flex; flex-direction: column; gap: 12px; text-decoration: none;">
+        <h4 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 24px; line-height: 1.25; color: #213721;">Glowmads in Bali</h4>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">Beauty-led travel is the defining 2026 trend. What it means here, and how to build a glow itinerary that survives real travel days.</p>
+        <span style="margin-top: 4px; display: inline-flex; align-items: center; gap: 9px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #213721;">Read <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 17px; height: 17px;" loading="lazy"/></span>
+      </a>
+
+      <a href="/blog/bali-honeymoon-spa-guide-2026/" class="dc-h-2" style="background: #F2F6EF; padding: 28px clamp(22px, 2.2vw, 32px) 32px; display: flex; flex-direction: column; gap: 12px; text-decoration: none;">
+        <h4 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 24px; line-height: 1.25; color: #213721;">Bali Honeymoon Spa Guide 2026</h4>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">Couple treatments, timing around dinners and events, private villa setup, and what to book on which night.</p>
+        <span style="margin-top: 4px; display: inline-flex; align-items: center; gap: 9px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #213721;">Read <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 17px; height: 17px;" loading="lazy"/></span>
+      </a>
+      <a href="/blog/lymphatic-drainage-massage-bali/" class="dc-h-2" style="background: #F2F6EF; padding: 28px clamp(22px, 2.2vw, 32px) 32px; display: flex; flex-direction: column; gap: 12px; text-decoration: none;">
+        <h4 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 24px; line-height: 1.25; color: #213721;">Lymphatic Drainage Massage in Bali: What It Actually Does</h4>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">What the evidence supports, what it does not, who should avoid it, and when it is genuinely worth booking.</p>
+        <span style="margin-top: 4px; display: inline-flex; align-items: center; gap: 9px; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #213721;">Read <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 17px; height: 17px;" loading="lazy"/></span>
+      </a>
+
+
+
 
     </div>
   </section>
@@ -329,7 +370,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <footer style="background: #F2F6EF; padding: clamp(48px, 6vw, 80px) clamp(24px, 5vw, 88px) 32px;">
     <div style="display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between;">
       <div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 18px;">
-        <img src="/assets/logo/logo-transparent.png" alt="Blissful Senja" style="width: 130px; height: auto;" />
+        <img src="/assets/logo/logo-transparent.webp" alt="Blissful Senja" style="width: 130px; height: auto;" loading="lazy" decoding="async" />
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">Mobile massage &amp; spa, delivered to villas, hotels and homes across Bali.</p>
         <p style="margin: 0; font-size: 16px; color: #617C5F;">Open 24 hours · 7 days a week</p>
       </div>
@@ -348,6 +389,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/ubud/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Ubud</a>
         <a href="/sanur/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Sanur</a>
         <a href="/uluwatu/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Uluwatu</a>
+        <a href="/nusa-dua/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Nusa Dua</a>
+        <a href="/denpasar/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Denpasar</a>
       </div>
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #899F87;">Book</p>

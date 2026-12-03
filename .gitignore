@@ -1,0 +1,9 @@
+# Server-only files with passwords, signing secrets or access tokens.
+# Keep these on the server only; they must never go into this public repo.
+api/config.php
+admin/invoice/config.php
+admin/cashflow/config.php
+admin/invoice/google/Code.gs
+admin/cashflow/google/Code.gs
+admin/invoice/data/*.json
+admin/cashflow/data/*.json

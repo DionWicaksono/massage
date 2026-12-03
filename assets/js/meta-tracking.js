@@ -290,5 +290,16 @@
         gclid:           getGclid()
       });
     }, true);
+
+    // Airbnb listing clicks (card-payment option). The booking itself happens
+    // on Airbnb, so this outbound click is the last step we can measure.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="airbnb.com/services"], a[href*="airbnb.com/sv/"]');
+      if (!a) return;
+      var loc = a.getAttribute('data-airbnb') || 'inline';
+      dlPush({ event: 'airbnb_click', button_location: loc, gclid: getGclid() });
+      try { if (window.gtag) window.gtag('event', 'airbnb_click', { button_location: loc }); } catch (err) {}
+      try { if (window.fbq) window.fbq('trackCustom', 'AirbnbClick', { button_location: loc }); } catch (err) {}
+    }, true);
   });
 })();

@@ -1,0 +1,23 @@
+# Blissful Senja invoice admin
+DirectoryIndex index.php
+Options -Indexes
+
+# Never let search engines index anything here
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
+
+# Settings, helpers, Google script, notes and test data are never served
+<FilesMatch "^(config\.php|lib\.php|.*\.gs|.*\.md|.*\.json)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>

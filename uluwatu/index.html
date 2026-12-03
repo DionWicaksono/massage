@@ -43,9 +43,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "name": "Blissful Senja — Mobile Massage Uluwatu",
     "description": "Professional mobile massage and spa services delivered to your clifftop villa, surf camp or resort in Uluwatu, Bali. Available 24/7. No transport fees.",
     "url": "https://blissfulsenja.com/uluwatu/",
-    "logo": "https://blissfulsenja.com/assets/logo/logo.png",
+    "logo": "https://blissfulsenja.com/assets/logo/logo.webp",
     "telephone": "+6282312693971",
-    "priceRange": "IDR 200.000 – IDR 700.000",
+    "priceRange": "IDR 250.000 – IDR 990.000",
     "openingHours": "Mo-Su 00:00-23:59",
     "areaServed": ["Uluwatu", "Padang Padang", "Bingin", "Balangan", "Impossible Beach", "Pecatu", "Jimbaran", "Ungasan", "Nyang Nyang", "Suluban"],
     "address": { "@type": "PostalAddress", "addressLocality": "Uluwatu", "addressRegion": "Bali", "addressCountry": "ID" },
@@ -68,11 +68,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <!-- End Meta Pixel Code -->
   <script src="/assets/js/meta-tracking.js" defer></script>
 
+<link rel="preload" as="image" href="/assets/img/Couple-Massage.webp" fetchpriority="high" />
 <!-- ===== Velvety design system ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap" /></noscript>
 <style>
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 150px; }
+  /* The page wrapper used overflow-x: hidden, which silently cancelled the sticky
+     header. overflow-x: clip contains the same overflow without creating a scroll
+     container, so the header stays put. Older Safari ignores it and simply keeps
+     the previous non-sticky behaviour. */
+  body { overflow-x: hidden; }
   body { margin: 0; background: #F2F6EF; -webkit-font-smoothing: antialiased; }
   * { box-sizing: border-box; }
   a { color: #213721; }
@@ -86,6 +95,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .dc-hidden { display: none !important; }
   [data-dc-ref="rail"]::-webkit-scrollbar { display: none; }
   img { max-width: 100%; }
+
+  /* The sticky header's backdrop-filter makes it the containing block for any
+     position:fixed descendant, which trapped the mobile nav drawer inside the
+     header box. Move the blur to a pseudo-element so the drawer can fill the screen. */
+  .site-header { background: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .site-header::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    background: rgba(242,246,239,0.94);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  }
 
   .nav-toggle, .nav-wa, .nav-close { display: none; }
   @media (max-width: 900px) {
@@ -156,11 +175,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding: 16px 24px !important; font-size: 14px !important;
     }
   }
+  @media (max-width: 900px) {
+    html { scroll-padding-top: 80px; }
+  }
   @media (max-width: 900px) and (prefers-reduced-motion: reduce) {
     .site-nav, .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
       transition: none;
     }
   }
+  /* ruled grids: draw the 1px lines per item so an incomplete last row shows no filled block */
+  .rule-grid { background: transparent !important; }
+  .rule-grid > * { box-shadow: 0 0 0 1px #C8D8C0; }
   .dc-h-1:hover{background: #3C5E39 !important;}
   .dc-h-2:hover{background: #E4ECE0 !important;}
   .dc-h-3:hover{background: rgba(242,246,239,0.12) !important;}
@@ -179,11 +204,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1383922460505005&ev=PageView&noscript=1" /></noscript>
-<div style="width: 100%; background: #F2F6EF; color: #213721; font-family: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; overflow-x: hidden;">
+<div style="width: 100%; background: #F2F6EF; color: #213721; font-family: 'Manrope', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 300; overflow-x: clip;">
 
   <header style="position: sticky; top: 0; z-index: 50; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 14px clamp(20px, 4vw, 64px); background: rgba(242,246,239,0.94); backdrop-filter: blur(8px); border-bottom: 1px solid #C8D8C0;" class="site-header">
     <a href="/" style="display: flex; align-items: center; gap: 14px; text-decoration: none; flex-shrink: 0;" class="brand-link">
-      <img class="brand-mark" src="/assets/logo/logo-mark.png" alt="" style="height: 54px; width: auto; display: block;" />
+      <img class="brand-mark" src="/assets/logo/logo-mark.webp" alt="" style="height: 54px; width: auto; display: block;" />
       <span class="brand-word" style="font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 400; letter-spacing: 0.06em; color: #213721; white-space: nowrap;">Blissful Senja</span>
     </a>
     <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px;" id="siteNav" class="site-nav"><button type="button" class="nav-close" id="navClose" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg></button>
@@ -200,7 +225,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </a>
     </nav>
   
-    <a class="nav-wa" href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20massage%20with%20Blissful%20Senja.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 L18 18 M18 6 L6 18"/></svg></a>
+    <a class="nav-wa" href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20massage%20with%20Blissful%20Senja.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.985-1.406A9.962 9.962 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"></path></svg></a>
     <button type="button" class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu"><span aria-hidden="true"></span></button>
   </header>
 
@@ -261,7 +286,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <div style="height: clamp(200px, 24vw, 320px); background: url('/assets/img/leaves-hero.jpg') center 55% / cover no-repeat; border-bottom: 1px solid #C8D8C0;"></div>
+  <div style="height: clamp(200px, 24vw, 320px); overflow: hidden; border-bottom: 1px solid #C8D8C0;"><img src="/assets/img/leaves-hero.webp" alt="" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block;" /></div>
 
   <section id="services" style="padding: clamp(64px, 8vw, 112px) clamp(20px, 5vw, 88px) clamp(56px, 6vw, 96px);">
     <div style="display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; margin-bottom: clamp(40px, 5vw, 72px);">
@@ -273,7 +298,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: #C8D8C0; border: 1px solid #C8D8C0;">
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Balinese_Traditional_Massage.png') center / cover no-repeat;" role="img" aria-label="Balinese Traditional Massage"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Balinese_Traditional_Massage.webp" alt="Balinese Traditional Massage" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">01</p>
           <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Balinese Traditional Massage</h3>
@@ -290,7 +315,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Deep_Tissue_Massage.png') center / cover no-repeat;" role="img" aria-label="Deep Tissue Massage"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Deep_Tissue_Massage.webp" alt="Deep Tissue Massage" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">02</p>
           <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Deep Tissue Massage</h3>
@@ -307,7 +332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Reflexology.png') center / cover no-repeat;" role="img" aria-label="Reflexology"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Reflexology.webp" alt="Reflexology" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">03</p>
           <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Reflexology</h3>
@@ -324,10 +349,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Couple-Massage.webp') center / cover no-repeat;" role="img" aria-label="Couple Massage Package"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Couple-Massage.webp" alt="Couple Massage Package" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">04</p>
-          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Couple Massage</h3>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Together at Senja</h3><p style="margin: -8px 0 0; font-size: 15px; font-style: italic; color: #617C5F;">Couple Massage · 2 therapists</p>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">Two therapists arrive together for a perfectly synchronised session. Share the experience with your partner in your clifftop villa — ideal for honeymoons, anniversaries or a romantic Uluwatu escape.</p>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #617C5F;">
             <span>Unforgettable in Uluwatu's clifftop villas</span>
@@ -341,15 +366,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Balinese_Traditional_Massage_and_Lulur.png') center / cover no-repeat;" role="img" aria-label="Balinese Massage + Scrub &amp; Lulur Package"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Balinese_Traditional_Massage_and_Lulur.webp" alt="Balinese Massage + Scrub &amp; Lulur Package" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">05</p>
-          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Balinese Massage + Lulur Scrub</h3>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Senja Body Ritual</h3><p style="margin: -8px 0 0; font-size: 15px; font-style: italic; color: #617C5F;">Balinese Massage + Scrub &amp; Lulur</p>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">A full-body massage followed by a traditional royal lulur body scrub. Get your skin glowing before a sunset dinner at Ulu Cliffhouse or a night at Single Fin — Uluwatu's most iconic sunset spot.</p>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #617C5F;">
             <span>Perfect before Single Fin &amp; Ulu Cliffhouse</span>
           </div>
-          <p style="margin: 6px 0 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #617C5F;">From <strong style="font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 400; letter-spacing: 0; color: #213721;">IDR 400.000</strong></p>
+          <p style="margin: 6px 0 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #617C5F;">From <strong style="font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 400; letter-spacing: 0; color: #213721;">IDR 480.000</strong></p>
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 8px;">
             <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Balinese%20Massage%20%2B%20Lulur%20Scrub%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 9px; font-size: 14px; letter-spacing: 0.08em; color: #213721; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 4px;" class="dc-h-4">Book via WhatsApp <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 17px; height: 17px;" loading="lazy"/></a>
             <a href="/price-list/" style="font-size: 14px; letter-spacing: 0.08em; color: #617C5F; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 4px;" class="dc-h-5">See pricelist</a>
@@ -358,14 +383,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <article style="background: #F2F6EF; padding: 0 0 32px;">
-        <div style="height: 220px; background: #E4ECE0 url('/assets/img/Group-Massage.png') center / cover no-repeat;" role="img" aria-label="Group Massage Package"></div>
+        <div style="height: 220px; background: #E4ECE0; overflow: hidden;"><img src="/assets/img/Group-Massage.webp" alt="Group Massage Package" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;" /></div>
         <div style="padding: 28px clamp(22px, 2.2vw, 34px) 0; display: flex; flex-direction: column; gap: 14px;">
           <p style="margin: 0; font-size: 12px; letter-spacing: 0.2em; color: #899F87;">06</p>
-          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Family / Group Massage</h3>
+          <h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 27px; line-height: 1.15; color: #213721;">Senja Family Ritual</h3><p style="margin: -8px 0 0; font-size: 15px; font-style: italic; color: #617C5F;">Balinese for 2 adults + kids massage</p>
           <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">2–5 therapists arrive together for a synchronised session. Perfect for surf trip groups, villa parties or family holidays staying in Uluwatu's stunning Bukit Peninsula retreats.</p>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #617C5F;">
             <span>Ideal for surf groups &amp; villa parties</span>
-            <span>Inquire for group pricing</span>
+            <span>Senja Family Ritual from IDR 900.000</span>
           </div>
           <p style="margin: 6px 0 0; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #617C5F;">From <strong style="font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 400; letter-spacing: 0; color: #213721;"></strong></p>
           <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 8px;">
@@ -379,6 +404,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   
+  <section style="padding: 0 clamp(20px, 5vw, 88px) clamp(40px, 5vw, 64px);">
+    <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 24px; margin: 0 0 18px;">
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: #617C5F;">Also available in Uluwatu</p>
+      <a href="/price-list/" style="font-size: 14px; letter-spacing: 0.08em; color: #617C5F; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 3px;" class="dc-h-7">Full price list</a>
+    </div>
+    <div class="rule-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: #C8D8C0; border: 1px solid #C8D8C0;">
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Foot%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Foot Massage</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 250.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Maderotherapy%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Maderotherapy Massage</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 700.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Lymphatic%20Drainage%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Lymphatic Drainage Massage</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 550.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20an%20Anti-Cellulite%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Anti-Cellulite Massage</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 700.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Hot%20Stone%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Hot Stone Massage</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 550.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Senja%20Rebalance%20Ritual%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Senja Rebalance Ritual · Full body + facial</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 450.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Senja%20Family%20Ritual%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Senja Family Ritual · 2 adults + 2 kids</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">from IDR 900.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Senja%20Hands%20and%20Toes%20Ritual%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Senja Hands &amp; Toes Ritual · Mani + pedi</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">IDR 550.000</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Facial%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Facial</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">inquire</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Braiding%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Braiding</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">inquire</span></a>
+        <a href="https://wa.me/6282312693971?text=Hi%2C%20I%27d%20like%20to%20book%20a%20Group%20Massage%20in%20Uluwatu.%20Could%20you%20please%20let%20me%20know%20your%20availability%3F" target="_blank" rel="noopener" class="dc-h-2" style="display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 16px; background: #F2F6EF; text-decoration: none;"><span style="font-size: 16px; color: #213721;">Group &amp; event massage · 2–5 therapists</span><span style="flex-shrink: 0; font-family: 'Cormorant Garamond', serif; font-size: 19px; color: #617C5F;">inquire</span></a>
+    </div>
+  </section>
+
   <section style="background: #899F87; padding: clamp(32px, 4vw, 44px) clamp(24px, 5vw, 88px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px;">
     <div style="display: flex; align-items: center; gap: 22px;">
       <div style="width: 54px; height: 54px; border-radius: 50%; border: 1px solid rgba(242,246,239,0.6); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
@@ -479,7 +524,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="/canggu/" style="padding: 11px 22px; border: 1px solid #C8D8C0; border-radius: 100px; font-size: 15px; color: #3C5E39; text-decoration: none;" class="dc-h-7">Canggu</a>
       <a href="/ubud/" style="padding: 11px 22px; border: 1px solid #C8D8C0; border-radius: 100px; font-size: 15px; color: #3C5E39; text-decoration: none;" class="dc-h-7">Ubud</a>
       <a href="/sanur/" style="padding: 11px 22px; border: 1px solid #C8D8C0; border-radius: 100px; font-size: 15px; color: #3C5E39; text-decoration: none;" class="dc-h-7">Sanur</a>
-      <a href="/uluwatu/" style="padding: 11px 22px; border: 1px solid #C8D8C0; border-radius: 100px; font-size: 15px; color: #3C5E39; text-decoration: none;" class="dc-h-7">Uluwatu</a>
+      <a href="/nusa-dua/" style="font-size: 15px; color: #3C5E39; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 3px;" class="dc-h-7">Nusa Dua</a>
+      <a href="/denpasar/" style="font-size: 15px; color: #3C5E39; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 3px;" class="dc-h-7">Denpasar</a>
       <span style="padding: 11px 22px; font-size: 15px; color: #899F87;">…and everywhere else in Bali</span>
     </div>
   </section>
@@ -523,7 +569,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <option style="color: #213721;">Balinese Traditional Massage</option>
             <option style="color: #213721;">Reflexology</option>
             <option style="color: #213721;">Deep Tissue Massage</option>
-            <option style="color: #213721;">Foot Massage</option>
+            <option style="color: #213721;">Foot Massage</option><option style="color: #213721;">Maderotherapy Massage</option><option style="color: #213721;">Lymphatic Drainage Massage</option><option style="color: #213721;">Anti-Cellulite Massage</option><option style="color: #213721;">Hot Stone Massage</option><option style="color: #213721;">Facial</option>
             <option style="color: #213721;">Balinese Massage + Scrub &amp; Lulur</option>
             <option style="color: #213721;">Full Body Massage + Facial Acupressure</option>
             <option style="color: #213721;">Couple Massage</option>
@@ -557,7 +603,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <option value="" style="color: #213721;">Select duration</option>
             <option style="color: #213721;">60 minutes</option>
             <option style="color: #213721;">90 minutes</option>
-            <option style="color: #213721;">120 minutes</option>
+            <option style="color: #213721;">120 minutes</option><option style="color: #213721;">150 minutes</option>
           </select>
         </label>
         <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 9px;">
@@ -590,7 +636,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <footer style="background: #F2F6EF; padding: clamp(48px, 6vw, 80px) clamp(24px, 5vw, 88px) 32px;">
     <div style="display: flex; flex-wrap: wrap; gap: 40px 64px; justify-content: space-between;">
       <div style="flex: 0 1 300px; display: flex; flex-direction: column; gap: 18px;">
-        <img src="/assets/logo/logo-transparent.png" alt="Blissful Senja" style="width: 130px; height: auto;" />
+        <img src="/assets/logo/logo-transparent.webp" alt="Blissful Senja" style="width: 130px; height: auto;" loading="lazy" decoding="async" />
         <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3C5E39;">Mobile massage &amp; spa, delivered to villas, hotels and homes across Bali.</p>
         <p style="margin: 0; font-size: 16px; color: #617C5F;">Open 24 hours · 7 days a week</p>
       </div>
@@ -609,6 +655,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/ubud/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Ubud</a>
         <a href="/sanur/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Sanur</a>
         <a href="/uluwatu/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Uluwatu</a>
+        <a href="/nusa-dua/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Nusa Dua</a>
+        <a href="/denpasar/" style="font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #3C5E39; text-decoration: none;">Denpasar</a>
       </div>
       <div style="display: flex; flex-direction: column; gap: 14px;">
         <p style="margin: 0 0 4px; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #899F87;">Book</p>
