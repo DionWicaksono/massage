@@ -91,6 +91,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   a { color: #213721; }
   a:hover { color: #617C5F; }
   @keyframes bsFadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.dc-h-6{transition:border-color .2s,transform .2s}.dc-h-6:hover{border-color:#899F87 !important;transform:translateY(-2px)}
 </style>
 <style>
 
@@ -238,16 +239,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <section aria-label="Pay by card" style="padding: clamp(28px, 3.4vw, 40px) clamp(24px, 5vw, 88px); background: #E4ECE0; border-bottom: 1px solid #C8D8C0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px;">
-    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 640px;">
-      <p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #617C5F;">Rated 5.0 on Airbnb</p>
+  <section aria-label="Pay by card" style="padding: clamp(32px, 4vw, 52px) clamp(24px, 5vw, 88px); background: #E4ECE0; border-bottom: 1px solid #C8D8C0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: center; gap: 24px 40px;">
+    <div style="display: flex; flex-direction: column; gap: 8px; max-width: 520px;">
+      <p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #617C5F;">Card payment</p>
       <h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.2; color: #213721;">Prefer to pay by card?</h2>
-      <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #3C5E39;">Book through our Airbnb listing and pay in Airbnb&rsquo;s secure checkout. Each Airbnb booking covers one guest; for couples and groups, message us on WhatsApp.</p>
+      <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #3C5E39;">Book us on Airbnb and pay in its secure checkout. Pick the listing that fits your booking; for groups of three or more, message us on WhatsApp.</p>
     </div>
-    <a href="https://www.airbnb.com/services/7131217" target="_blank" rel="noopener" data-airbnb="pricelist_band" style="display: inline-flex; align-items: center; gap: 12px; padding: 16px 30px; border-radius: 100px; border: 1px solid #213721; color: #213721; text-decoration: none; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;" class="dc-h-2">
-      Book on Airbnb
-      <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 20px; height: 20px;" loading="lazy"/>
-    </a>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px;">
+      <a href="https://www.airbnb.com/services/7131217" target="_blank" rel="noopener" data-airbnb="pricelist_band_solo" class="dc-h-6" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; background: #F6F3EC; border: 1px solid #C8D8C0; border-radius: 16px; text-decoration: none; color: #213721;">
+        <span style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #617C5F;">Rated 5.0 on Airbnb</span>
+        <span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.2;">Solo treatments</span>
+        <span style="font-size: 15px; line-height: 1.55; color: #3C5E39;">Balinese, deep tissue, foot massage, reflexology and more, for one guest.</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;">Book on Airbnb <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 18px; height: 18px;" loading="lazy"/></span>
+      </a>
+      <a href="https://www.airbnb.com/services/7294684" target="_blank" rel="noopener" data-airbnb="pricelist_band_couples" class="dc-h-6" style="display: flex; flex-direction: column; gap: 6px; padding: 22px 24px; background: #F6F3EC; border: 1px solid #C8D8C0; border-radius: 16px; text-decoration: none; color: #213721;">
+        <span style="font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #617C5F;">Couples &amp; spa</span>
+        <span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.2;">Couples &amp; spa rituals</span>
+        <span style="font-size: 15px; line-height: 1.55; color: #3C5E39;">Couple massage with two therapists, lulur body ritual and the 2-hour massage.</span>
+        <span style="display: inline-flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;">Book on Airbnb <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 18px; height: 18px;" loading="lazy"/></span>
+      </a>
+    </div>
   </section>
 
   <section id="massage" style="padding: clamp(56px, 7vw, 100px) clamp(20px, 5vw, 88px);">
@@ -582,7 +593,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         Fill booking form
         <img src="/assets/icons/arrow-forest.svg" alt="" style="width: 20px; height: 20px;" loading="lazy"/>
       </a>
-      <p style="flex-basis: 100%; margin: 4px 0 0; font-size: 15px; color: #617C5F;">Paying by card? <a href="https://www.airbnb.com/services/7131217" target="_blank" rel="noopener" data-airbnb="pricelist_cta" style="color: #213721; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 2px;" class="dc-h-3">Book on Airbnb</a></p>
+      <p style="flex-basis: 100%; margin: 4px 0 0; font-size: 15px; color: #617C5F;">Paying by card? Book on Airbnb: <a href="https://www.airbnb.com/services/7131217" target="_blank" rel="noopener" data-airbnb="pricelist_cta_solo" style="color: #213721; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 2px;" class="dc-h-3">solo treatments</a> &middot; <a href="https://www.airbnb.com/services/7294684" target="_blank" rel="noopener" data-airbnb="pricelist_cta_couples" style="color: #213721; text-decoration: none; border-bottom: 1px solid #C8D8C0; padding-bottom: 2px;" class="dc-h-3">couples &amp; spa rituals</a></p>
     </div>
   </section>
 
