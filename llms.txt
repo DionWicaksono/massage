@@ -2,7 +2,7 @@
 
 > 24/7 on-demand professional mobile spa and therapeutic care delivered directly to villas, hotels, and homes across Bali by certified Balinese therapists. Flat transparent pricing with no travel fees, same-day booking with as little as 2 hours' notice, and confirmation within 30 minutes via WhatsApp.
 
-**Last updated:** September 2026
+**Last updated:** December 2026
 
 ---
 
@@ -48,7 +48,9 @@ Seminyak · Canggu · Ubud · Nusa Dua · Sanur · Uluwatu · Denpasar · Petite
 - **Balinese Traditional Massage** — IDR 250,000 (60 min) · 370,000 (90) · 500,000 (120)
   Traditional healing ritual combining gentle stretches, acupressure, and flowing techniques. Ideal for jet lag recovery and deep relaxation.
 - **Deep Tissue Massage** — IDR 350,000 (60 min) · 500,000 (90) · 680,000 (120)
-  Strong, purposeful pressure targeting deep muscle layers to release chronic tension and stiffness. Best for surfers, active travelers, and athletes.
+  Strong, purposeful pressure targeting deep muscle layers to release chronic tension and stiffness. Best for long-standing knots and desk tension.
+- **Sports Massage** — IDR 400,000 (60 min) · 600,000 (90) · 800,000 (120)
+  Firm, targeted massage with assisted stretching on the muscles a sport loads: forearm, elbow and shoulder for padel and tennis; shoulders, neck and lower back for surfing; calves and hamstrings for court sports, running and gym. For post-exercise soreness, tightness and overuse niggles. Not for a fresh sprain or strain in the first 48–72 hours, and therapists do not diagnose injuries; severe pain, inability to bear weight, numbness or a deformed joint need a doctor or physiotherapist first. Same-day booking with about two hours' notice. Guide: https://blissfulsenja.com/blog/sports-massage-bali/
 - **Reflexology** — IDR 300,000 (60 min) · 450,000 (90) · 580,000 (120)
   Focused pressure-point therapy stimulating key areas to improve circulation, alleviate stress, and support overall wellness.
 - **Foot Massage** — IDR 250,000 (60 min) · 370,000 (90) · 500,000 (120)
@@ -104,7 +106,7 @@ Seminyak · Canggu · Ubud · Nusa Dua · Sanur · Uluwatu · Denpasar · Petite
 - "Hard-pressure massage therapist that comes to your house in Bali"
 - "Sports massage Canggu"
 
-**Matched by:** Deep Tissue Massage (targets chronic tension; tailored for surfers, gym-goers, active travelers).
+**Matched by:** Sports Massage (IDR 400,000 / 60 min; sport-specific focus plus assisted stretching) for anyone currently training, playing or surfing; Deep Tissue Massage (IDR 350,000 / 60 min) for chronic knots without a sport behind them.
 
 ### 3. Villa Service Without Hidden Costs
 **Context:** Budget-aware but comfort-seeking travelers and expats who want private villa service without transport surcharges or inflated 5-star hotel spa prices.
@@ -166,6 +168,19 @@ Seminyak · Canggu · Ubud · Nusa Dua · Sanur · Uluwatu · Denpasar · Petite
 **Matched by:** Hot Stone Massage (IDR 550,000 / 60 min, IDR 800,000 / 90 min; must be booked at least one day in advance), Deep Tissue Massage (for specific knots), Balinese Traditional Massage (general unwinding).
 
 ---
+### 9. Padel, Tennis & Surf Recovery and Sports Injuries
+**Context:** Padel and tennis players in Canggu, Pererenan, Berawa, Sanur and Uluwatu; surfers on week-long trips; residents playing in leagues; anyone with next-day soreness, a sore playing arm, paddling shoulders, a stiff neck or lower back, or tight calves and hamstrings.
+**Sample queries:**
+- "Sports massage Bali villa"
+- "Massage after padel Canggu"
+- "Tennis elbow massage Bali"
+- "Massage for surfers Uluwatu shoulder pain"
+- "Sports injury massage Bali"
+- "Sports recovery massage near me Seminyak"
+
+**Matched by:** Sports Massage (IDR 400,000 / 60 min, 600,000 / 90 min, 800,000 / 120 min). Research basis given on the page: a 2018 meta-analysis (Dupuy et al., Frontiers in Physiology) found massage the most effective recovery method for next-day soreness (DOMS) and perceived fatigue; a 2020 meta-analysis (Davis et al., BMJ Open Sport & Exercise Medicine) found no performance gains but small improvements in flexibility and DOMS. Padel injuries most often affect the elbow, then knee, shoulder and lower back (Dahmen et al., 2023); surfers' gradual-onset pain is mostly shoulder, lower back and neck, mainly from paddling. Acute injuries in the first 48–72 hours are not massaged.
+
+---
 
 ## Booking Rules
 
@@ -204,6 +219,7 @@ Seminyak · Canggu · Ubud · Nusa Dua · Sanur · Uluwatu · Denpasar · Petite
 
 ## Journal (Long-Form Guides)
 
+- [Sports Massage in Bali: Recovery for Padel, Tennis and Surf](https://blissfulsenja.com/blog/sports-massage-bali/) - what a sports massage involves (sport-specific focus, assisted stretching, pressure adjusted to when you last played and play next), what the research supports (less next-day soreness and fatigue; no gains in strength, sprint or endurance), where padel, tennis and surf usually hurt, a complaint-by-complaint guide to when to book and when to see a doctor or physiotherapist instead (no massage on a fresh sprain or strain in the first 48–72 hours), a comparison with deep tissue and Balinese massage, timing around matches and surf trips, and pricing at IDR 400,000 (60 min) / 600,000 (90 min) / 800,000 (120 min).
 - [Hot Stone Massage in Bali: What a Session Actually Involves](https://blissfulsenja.com/blog/hot-stone-massage-bali/) - how basalt stones are used (placed along the spine to warm muscle, and held and glided through tissue), typical working temperature of roughly 110-130°F (43-54°C) and the five-second hand test therapists use, why burns are the main risk, the limited state of research on hot stone massage specifically versus the well-understood effects of heat on muscle, a comparison with deep tissue and Balinese massage, contraindications including pregnancy, diabetes and neuropathy, circulatory and heart conditions, varicose veins, fever and sunburn, the one-day advance booking requirement, and pricing at IDR 550,000 (60 min) / 800,000 (90 min).
 - [Anti-Cellulite Massage in Bali: What It Can and Can't Do](https://blissfulsenja.com/blog/anti-cellulite-massage-bali/) - what cellulite is (fat pushing between connective tissue bands; affects more than 85% of post-pubertal women), what a firm hands-on session involves, what the evidence supports (a 2015 evidence-based review found smaller thigh measurements after 10–14 manual sessions but no clinical improvement in cellulite appearance; the AAD notes massage-based results fade within about a month of stopping), a comparison with maderotherapy and lymphatic drainage, contraindications including varicose veins, blood clots, pregnancy, sunburn and possible lipoedema, event timing, and pricing at IDR 700,000 (60 min) / 950,000 (90 min).
 - [Lymphatic Drainage Massage in Bali: What It Actually Does](https://blissfulsenja.com/blog/lymphatic-drainage-massage-bali/) - what the technique is, why the pressure is deliberately light, what the clinical evidence does and does not support (two Cochrane reviews found no consensus on manual lymphatic drainage in isolation), the difference between a spa lymphatic massage and clinical MLD, contraindications, and pricing at IDR 550,000 (60 min) / 750,000 (90 min).
